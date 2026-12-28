@@ -1,0 +1,28 @@
+name: Feature request
+description: Propose a specific improvement.
+body:
+- type: markdown
+  attributes:
+    value: For vulnerabilities, follow the repository security policy privately. Remove
+      secrets and personal information.
+- type: textarea
+  id: problem
+  attributes:
+    label: Problem
+    description: Who encounters this and what are they trying to do?
+  validations:
+    required: true
+- type: textarea
+  id: proposal
+  attributes:
+    label: Proposed change
+    description: Describe the desired behavior and how we could verify it.
+  validations:
+    required: true
+- type: textarea
+  id: alternatives
+  attributes:
+    label: Alternatives
+    description: What workarounds have you tried?
+  validations:
+    required: false
