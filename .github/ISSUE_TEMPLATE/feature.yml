@@ -3,8 +3,11 @@ description: Propose a specific improvement.
 body:
 - type: markdown
   attributes:
-    value: For vulnerabilities, follow the repository security policy privately. Remove
-      secrets and personal information.
+    value: |
+      This form is public. Remove secrets and personal information.
+      For sensitive concerns, use the project's own private channels or see
+      [security reporting](https://github.com/epsilon-records/.github/blob/main/SECURITY.md)
+      and [community conduct](https://github.com/epsilon-records/.github/blob/main/CODE_OF_CONDUCT.md).
 - type: textarea
   id: problem
   attributes:

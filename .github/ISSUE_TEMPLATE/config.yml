@@ -1,1 +1,11 @@
 blank_issues_enabled: true
+contact_links:
+  - name: Report a security concern privately
+    url: https://github.com/epsilon-records/.github/blob/main/SECURITY.md
+    about: Read the private reporting instructions before sharing any details.
+  - name: Report a conduct concern privately
+    url: https://github.com/epsilon-records/.github/blob/main/CODE_OF_CONDUCT.md
+    about: Find a confidential route or ask for a decision to be reviewed.
+  - name: Get help
+    url: https://github.com/epsilon-records/.github/blob/main/SUPPORT.md
+    about: Find support for setup and usage questions.

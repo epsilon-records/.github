@@ -1,22 +1,25 @@
 name: Bug report
-description: Describe a reproducible defect.
+description: Report a defect or accessibility barrier.
 body:
 - type: markdown
   attributes:
-    value: For vulnerabilities, follow the repository security policy privately. Remove
-      secrets and personal information.
+    value: |
+      This form is public. Remove secrets and personal information.
+      For sensitive concerns, use the project's own private channels or see
+      [security reporting](https://github.com/epsilon-records/.github/blob/main/SECURITY.md)
+      and [community conduct](https://github.com/epsilon-records/.github/blob/main/CODE_OF_CONDUCT.md).
 - type: textarea
   id: environment
   attributes:
     label: Version and environment
-    description: Include the release or revision, platform and relevant tools or hardware.
+    description: Include your version, platform and relevant tools or assistive technology. Omit medical details.
   validations:
     required: true
 - type: textarea
   id: steps
   attributes:
     label: Steps to reproduce
-    description: Start with the smallest example that shows the problem.
+    description: Describe the smallest example in words. Screenshots are optional.
   validations:
     required: true
 - type: textarea
