@@ -1,4 +1,4 @@
-# Epsilon
+# Epsilon Labs
 
 **An independent AI-native venture studio.**
 
@@ -16,4 +16,4 @@ We build accountable AI, software infrastructure, music technology, games and re
 
 Keep systems simple, reproducible and secure. Build with accountability, testable interfaces and long-term maintainability in mind.
 
-[Explore Epsilon](https://meetepsilon.com) · [Contact us](mailto:nate@epsilonrecords.com)
+[Epsilon Labs](https://epsilonlabs.co) · [Explore Epsilon](https://meetepsilon.com) · [LinkedIn](https://www.linkedin.com/company/epsilonlabs-co/) · [Contact](mailto:nate@epsilonlabs.co)
